@@ -8,41 +8,44 @@
 <style>
 *{box-sizing:border-box}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;color:#e6edf3;background:#0b1220;line-height:1.6}
-a{color:#5eead4}
-.hero{background:radial-gradient(600px 300px at 20% 0%,#134e4a 0%,transparent 60%),radial-gradient(500px 300px at 90% 10%,#1e3a8a 0%,transparent 55%),linear-gradient(180deg,#0f172a,#0b1220);padding:56px 20px 40px;border-bottom:1px solid #1e293b}
-.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-h1{font-size:42px;line-height:1.05;margin:0 0 12px;letter-spacing:-0.02em}
-.tag{font-size:19px;color:#5eead4;font-weight:700;margin:0 0 10px}
-.nav{color:#94a3b8;margin:0 0 16px}
-.nav a{margin-right:12px}
-main{max-width:880px;margin:0 auto;padding:32px 20px 64px}
-.card{background:#111827;border:1px solid #1e293b;border-radius:18px;padding:28px;margin:20px 0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-h2{font-size:22px;margin:0 0 12px;color:#f8fafc}
-p{margin:0 0 12px;color:#cbd5e1}
-ul{margin:0;padding-left:20px;color:#cbd5e1}
-li{margin-bottom:8px}
+a{color:#5eead4;text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:rgba(11,18,32,.85);backdrop-filter:blur(8px);border-bottom:1px solid #1e293b}
+.nav b{letter-spacing:.12em}
+.nav a{margin-left:18px;color:#cbd5e1;font-weight:600;font-size:14px}
+.hero{padding:72px 24px 56px;background:radial-gradient(700px 320px at 15% 0%,#134e4a 0%,transparent 60%),radial-gradient(500px 300px at 90% 10%,#1e3a8a 0%,transparent 55%),linear-gradient(180deg,#0f172a,#0b1220)}
+.hero-inner{max-width:1080px;margin:0 auto}
+.eyebrow{color:#5eead4;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px;margin:0 0 16px}
+h1{font-size:clamp(48px,8vw,96px);line-height:.92;margin:0 0 16px;letter-spacing:-.03em;font-weight:900}
+h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px #5eead4}
+.lede{font-size:clamp(19px,2.6vw,26px);line-height:1.35;color:#cbd5e1;max-width:760px;margin:0 0 24px}
+main{max-width:1080px;margin:0 auto;padding:24px 24px 72px}
+section{padding:40px 0;border-top:1px solid #1e293b}
+.num{color:#5eead4;font-weight:800;letter-spacing:.15em;font-size:13px;text-transform:uppercase}
+h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:8px 0 16px;letter-spacing:-.02em}
+p{margin:0 0 14px;color:#cbd5e1;font-size:17px}
+.card{background:#111827;border:1px solid #1e293b;border-radius:20px;padding:28px;box-shadow:0 12px 32px rgba(0,0,0,.28)}
 .muted{color:#94a3b8;font-size:14px}
-footer{color:#94a3b8;font-size:14px;border-top:1px solid #1e293b;padding-top:16px}
+footer{color:#94a3b8;font-size:14px;border-top:1px solid #1e293b;padding:24px}
 </style>
 </head>
 <body>
-<div class="hero"><div class="wrap">
-<p class="nav"><a href="index.html">About</a> <a href="blog.html">Blog</a></p>
-<h1>Blog — Everyday AI Ideas</h1>
-<p class="tag">Notes from everyday work</p>
-<p>AI ideas, findings, and architecture designs — whatever I want to share from what I'm working on.</p>
-</div></div>
+<nav class="nav"><b>DR — DHIVAKARAN RAVI</b><span><a href="index.html">About</a><a href="blog.html">Blog</a><a href="https://github.com/DhivakaranRavi">GitHub</a></span></nav>
+<header class="hero"><div class="hero-inner">
+<p class="eyebrow">Blog &middot; Everyday work</p>
+<h1>Everyday<br><span>AI Ideas</span></h1>
+<p class="lede">AI ideas, findings, and architecture designs — whatever I want to share from what I'm working on.</p>
+</div></header>
 <main>
+<section>
+<p class="num">01 — Posts</p>
+<h2>Latest notes</h2>
 <div class="card">
-<h2>Posts</h2>
-<ul>
-<li><strong>Coming soon</strong> — <span class="muted">First post: an AI idea, finding, or architecture design from everyday work.</span></li>
-</ul>
+<p><strong>Coming soon</strong> — <span class="muted">First post: an AI idea, finding, or architecture design from everyday work.</span></p>
 <p class="muted">To add a post, tell me the idea, finding, or design and I'll put it here.</p>
 </div>
-<footer>
-<p><a href="index.html">&larr; Back to About — Dhivakaran Ravi</a> &middot; <a href="https://github.com/DhivakaranRavi">github.com/DhivakaranRavi</a></p>
-</footer>
+</section>
 </main>
+<footer><p><a href="index.html">&larr; Back to About — Dhivakaran Ravi</a> &middot; <a href="https://github.com/DhivakaranRavi">github.com/DhivakaranRavi</a></p></footer>
 </body>
 </html>
